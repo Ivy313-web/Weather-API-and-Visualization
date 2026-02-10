@@ -1,5 +1,5 @@
 import requests
-API_KEY = '241a8d41ea28ca166d203a289a30066f'
+API_KEY = 'OPEN_WEATHER_API'#find the API key in .env file
 import graphics_weather
 
 while True:
@@ -63,4 +63,5 @@ while True:
         else:
             print('Please tell me only y or n')
             continue
+
     break
